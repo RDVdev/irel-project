@@ -1,0 +1,31 @@
+# Fill this file with your actual 5 source links before running ingest.py
+
+- id: hinglish-dsa-basics
+  url: "https://www.youtube.com/watch?v=REPLACE_ME_1"
+  languages: ["Hindi", "English"]
+  topic: "Data Structures"
+  notes: "Code-mixed Hinglish teaching style"
+
+- id: hinglish-os-process-thread
+  url: "https://www.youtube.com/watch?v=REPLACE_ME_2"
+  languages: ["Hindi", "English"]
+  topic: "Operating Systems"
+  notes: "Contains colloquial terms and analogies"
+
+- id: hinglish-dbms-normalization
+  url: "https://www.youtube.com/watch?v=REPLACE_ME_3"
+  languages: ["Hindi", "English"]
+  topic: "DBMS"
+  notes: "Technical lecture with heavy code-mixing"
+
+- id: hinglish-cn-routing
+  url: "https://www.youtube.com/watch?v=REPLACE_ME_4"
+  languages: ["Hindi", "English"]
+  topic: "Computer Networks"
+  notes: "Informal mixed-language explanation"
+
+- id: hinglish-ml-regression
+  url: "https://www.youtube.com/watch?v=REPLACE_ME_5"
+  languages: ["Hindi", "English"]
+  topic: "Machine Learning"
+  notes: "Code-mixed conceptual walkthrough"

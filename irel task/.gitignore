@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Large/derived artifacts
+data/raw_audio/
+data/audio/
+data/transcripts/
+data/manifest.json
+outputs/graphs/
+outputs/run_summary.json

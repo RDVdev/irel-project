@@ -1,0 +1,133 @@
+{
+  "video_id": "rwfh6ploiei-test",
+  "video_url": "https://www.youtube.com/watch?v=rWFH6PLOIEI",
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "concepts": [
+    {
+      "id": "process",
+      "canonical_name": "Process",
+      "aliases": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "summary": "An instance of a computer program that is being executed, often requiring resources to complete its task."
+    },
+    {
+      "id": "resource",
+      "canonical_name": "Resource",
+      "aliases": [
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "printer"
+      ],
+      "summary": "Any item, such as a hardware device or a piece of data, that a process needs to complete its execution."
+    },
+    {
+      "id": "synchronization",
+      "canonical_name": "Synchronization",
+      "aliases": [],
+      "summary": "The coordination of multiple processes or threads to ensure that they access shared resources in a controlled manner, often to prevent issues like deadlocks."
+    },
+    {
+      "id": "deadlock",
+      "canonical_name": "Deadlock",
+      "aliases": [
+        "deadlock state",
+        "deadlock situation"
+      ],
+      "summary": "A situation in which two or more processes are waiting indefinitely for an event to happen that will never happen, often due to each process holding a resource and waiting for another resource held by another process."
+    },
+    {
+      "id": "mutual_exclusion",
+      "canonical_name": "Mutual Exclusion",
+      "aliases": [],
+      "summary": "A condition where a resource can only be used by one process at a time, meaning that if one process is using it, no other process can use it simultaneously."
+    },
+    {
+      "id": "no_preemption",
+      "canonical_name": "No Preemption",
+      "aliases": [],
+      "summary": "A condition where a resource, once allocated to a process, cannot be forcibly taken away from that process; it must be voluntarily released by the process holding it."
+    },
+    {
+      "id": "hold_and_wait",
+      "canonical_name": "Hold and Wait",
+      "aliases": [],
+      "summary": "A condition where a process is holding at least one resource and is waiting to acquire additional resources that are currently being held by other processes."
+    },
+    {
+      "id": "circular_wait",
+      "canonical_name": "Circular Wait",
+      "aliases": [],
+      "summary": "A condition where a set of processes {P0, P1, ..., Pn} exists such that P0 is waiting for a resource held by P1, P1 is waiting for a resource held by P2, ..., Pn-1 is waiting for a resource held by Pn, and Pn is waiting for a resource held by P0, forming a cycle."
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "deadlock",
+      "target": "mutual_exclusion",
+      "relation": "prerequisite",
+      "confidence": 1.0,
+      "rationale": "Mutual exclusion is explicitly stated as one of the four necessary conditions for deadlock, explained after deadlock is introduced."
+    },
+    {
+      "source": "deadlock",
+      "target": "no_preemption",
+      "relation": "prerequisite",
+      "confidence": 1.0,
+      "rationale": "No preemption is explicitly stated as one of the four necessary conditions for deadlock, explained after deadlock is introduced."
+    },
+    {
+      "source": "deadlock",
+      "target": "hold_and_wait",
+      "relation": "prerequisite",
+      "confidence": 1.0,
+      "rationale": "Hold and wait is explicitly stated as one of the four necessary conditions for deadlock, explained after deadlock is introduced."
+    },
+    {
+      "source": "deadlock",
+      "target": "circular_wait",
+      "relation": "prerequisite",
+      "confidence": 1.0,
+      "rationale": "Circular wait is explicitly stated as one of the four necessary conditions for deadlock, explained after deadlock is introduced."
+    },
+    {
+      "source": "process",
+      "target": "deadlock",
+      "relation": "prerequisite",
+      "confidence": 0.9,
+      "rationale": "Understanding processes is fundamental to comprehending deadlock scenarios involving multiple competing entities."
+    },
+    {
+      "source": "resource",
+      "target": "deadlock",
+      "relation": "prerequisite",
+      "confidence": 0.9,
+      "rationale": "Understanding resources is fundamental to comprehending deadlock scenarios involving competition for shared items."
+    },
+    {
+      "source": "synchronization",
+      "target": "deadlock",
+      "relation": "prerequisite",
+      "confidence": 0.8,
+      "rationale": "Deadlock is discussed within the context of synchronization problems, as shown by the S1/S2 example."
+    }
+  ],
+  "pedagogical_flow": [
+    "process",
+    "resource",
+    "synchronization",
+    "deadlock",
+    "mutual_exclusion",
+    "no_preemption",
+    "hold_and_wait",
+    "circular_wait"
+  ]
+}

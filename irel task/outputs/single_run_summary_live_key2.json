@@ -1,0 +1,17 @@
+{
+  "run_started_at_utc": "2026-03-05T16:59:25+00:00",
+  "whisper_model": "base",
+  "whisper_device": "cpu",
+  "llm_model": "models/gemini-2.5-flash",
+  "processed": [
+    {
+      "video_id": "rwfh6ploiei-test",
+      "video_url": "https://www.youtube.com/watch?v=rWFH6PLOIEI",
+      "transcript_path": "data/transcripts/rwfh6ploiei-test.txt",
+      "structured_path": "data/structured/rwfh6ploiei-test.json",
+      "graph_path": "outputs/graphs/rwfh6ploiei-test.html"
+    }
+  ],
+  "failed": [],
+  "run_completed_at_utc": "2026-03-05T16:59:46+00:00"
+}
